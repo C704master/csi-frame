@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# API keys and secrets
+.env
+*.secret
+
+# Trained models (too large for git, regenerate with evaluate.py)
+src/models/*.pkl
+
+# Experiment results (reproducible by running evaluate.py)
+src/results/
+
+# Payload generation checkpoints (intermediate artifacts)
+src/payload_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

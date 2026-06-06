@@ -1,0 +1,2 @@
+# 模型文件
+# 首次运行 evaluate.py 时自动生成 vectorizer.pkl 和 classifier.pkl
